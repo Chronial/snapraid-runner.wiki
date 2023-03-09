@@ -4,4 +4,4 @@ Please check [the project's Readme](https://github.com/Chronial/snapraid-runner/
 
 This wiki contains further information on:
 
-* [How to use snapraid-runner with gmail]
+* [[How to use snapraid-runner with gmail]]
